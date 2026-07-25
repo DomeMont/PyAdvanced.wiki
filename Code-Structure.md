@@ -77,9 +77,9 @@ Uses the part to determine the list of names that will be used:
     Leg: Hip, Knee, Ankle, EndFoot
 Then executes create_skeleton() for each system (main, FK, IK) and renames the joints according to each one. Puts the joint group under the Main group and the executes the following functions using custon_name as anything that was changed in the item name in the tree view and part to look for the keywords for Arm and Leg:
 
-* create_limb_fk()  Creates a control for each joint except the last one, positions them, makes a parent constraint and creates the hierarchy. It also creates a stretch system using nodes and adding the Stretch attribute.
-* create_limb_ik()  Creates the control names, the controls, positions them and creates the hierarchy. Then makes the IK from the first to the second to last joint using variables that determine the names, adds the IK Handle under the hierarchy and parent constraint the controls to the joints.
-* fkik_blend()  Creates a FK / IK switch. First creates a list for each joint chain, names the control using the custon_name and part args. Adds the attribute and using a blend color node for translation and rotation for each joint connects the switch system. Then connects the visibility of the items to toggle between controls.
+* ### create_limb_fk()  Creates a control for each joint except the last one, positions them, makes a parent constraint and creates the hierarchy. It also creates a stretch system using nodes and adding the Stretch attribute.
+* ### create_limb_ik()  Creates the control names, the controls, positions them and creates the hierarchy. Then makes the IK from the first to the second to last joint using variables that determine the names, adds the IK Handle under the hierarchy and parent constraint the controls to the joints.
+* ### fkik_blend()  Creates a FK / IK switch. First creates a list for each joint chain, names the control using the custon_name and part args. Adds the attribute and using a blend color node for translation and rotation for each joint connects the switch system. Then connects the visibility of the items to toggle between controls.
 
 ## create_custom_controls()
 > Args:
