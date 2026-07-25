@@ -25,6 +25,7 @@ For now yo can open the PickAPart.py module in maya and execute it. Upon launchi
     <img width="329" height="313" alt="Deleted result" src="https://github.com/user-attachments/assets/74d3f4f6-4fc1-4495-a363-a7744736d6f1" />
 
     We can also change the Part name with double click. **But we must mantain the original Part name somewhere in the final name.**
+
     <img width="328" height="314" alt="Double click to change Part name" src="https://github.com/user-attachments/assets/c7a43dc3-ebdd-4637-8d85-f188b08e4bd2" />
 
 5. Once all our desired Parts are added we create the guides with the **"Create Guides"** button. This guives us a group of locators for each Part we have. _For now the limbs start with the Shoulder / Hip and the las guide works to help the orientation of the Wrist / Ankle._
