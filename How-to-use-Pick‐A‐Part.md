@@ -5,7 +5,7 @@ For now you can open the PickAPart.py module in maya and execute it. Upon launch
 <img width="327" height="314" alt="UI Start" src="https://github.com/user-attachments/assets/c415ffd1-36c5-4ee3-ab49-44878f8fb93c" />
 
 
-1. We start by writting the name of the group that will contain our rig.
+1. We start by writing the name of the group that will contain our rig.
 
     <img width="329" height="89" alt="Add Main name Crop" src="https://github.com/user-attachments/assets/8ac39a95-f856-45cb-aebf-e58d3c5317ae" />
 
@@ -24,16 +24,16 @@ For now you can open the PickAPart.py module in maya and execute it. Upon launch
     <img width="325" height="312" alt="Delete pop up" src="https://github.com/user-attachments/assets/d793bb4a-d382-41d2-b767-a1e7dacb5c04" />
     <img width="329" height="313" alt="Deleted result" src="https://github.com/user-attachments/assets/74d3f4f6-4fc1-4495-a363-a7744736d6f1" />
 
-    We can also change the Part name with double click. **But we must mantain the original Part name somewhere in the final name.**
+    We can also change the Part name with a double click. **But we must maintain the original Part name somewhere in the final name.**
 
     <img width="328" height="314" alt="Double click to change Part name" src="https://github.com/user-attachments/assets/c7a43dc3-ebdd-4637-8d85-f188b08e4bd2" />
 
-5. Once all our desired Parts are added we create the guides with the **"Create Guides"** button. This guives us a group of locators for each Part we have. _For now the limbs start with the Shoulder / Hip and the las guide works to help the orientation of the Wrist / Ankle._
+5. Once all our desired Parts are added we create the guides with the **"Create Guides"** button. This gives us a group of locators for each Part we have. _For now the limbs start with the Shoulder / Hip and the last guide works to help the orientation of the Wrist / Ankle._
 You will also see an extra guide outside the main guide hierarchy that works as the pole vector position for the IK system.
     
     <img width="1170" height="509" alt="Comparition Guides Iron Giant Correct" src="https://github.com/user-attachments/assets/204c9aed-bc03-4a0b-b17f-5197907c90a0" />
 
-6. Whe the guides are ready you can click de "Create Rig" button. Everything that is created will go under a main group and you will get two Main controls for the rig. You can the adjust the size of the controls according to the geometry.
+6. When the guides are ready you can click the "Create Rig" button. Everything that is created will go under a main group and you will get two Main controls for the rig. You can then adjust the size of the controls according to the geometry.
 
     <img width="578" height="511" alt="Controls Iron Giant Lims" src="https://github.com/user-attachments/assets/ac37acd9-b714-4a28-8b1d-c10f3e9f257b" />
 
