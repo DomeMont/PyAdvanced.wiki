@@ -1,6 +1,6 @@
 ## How to use
 
-For now yo can open the PickAPart.py module in maya and execute it. Upon launching the tool, we are presented with this window:
+For now you can open the PickAPart.py module in maya and execute it. Upon launching the tool, we are presented with this window:
 
 <img width="327" height="314" alt="UI Start" src="https://github.com/user-attachments/assets/c415ffd1-36c5-4ee3-ab49-44878f8fb93c" />
 
