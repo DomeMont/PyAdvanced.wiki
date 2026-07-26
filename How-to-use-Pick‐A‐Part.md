@@ -1,4 +1,11 @@
-## How to use
+# Preview
+
+https://github.com/user-attachments/assets/f5169c28-85ae-44ed-a61c-e7c9f34e5c70
+
+
+<img width="658" height="626" alt="ViewTreeUI" src="https://github.com/user-attachments/assets/d901f92d-566a-4799-803b-688427f29126" />
+
+# How to use
 
 For now you can open the PickAPart.py module in maya and execute it. Upon launching the tool, we are presented with this window:
 
