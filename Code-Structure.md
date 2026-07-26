@@ -29,7 +29,7 @@ Gets the item in the option menu and executes _add_to_hierarchy()_ to add it to 
 ```
 
 ## create_guides()
-Gets the items in the tree view, goes through them and executes the corresponding function for each item. It looks for keywords in the items ('Arm', 'Leg') so even if you change the names in the tree view the items should mantain this for it to work.
+Gets the items in the tree view, goes through them and executes the corresponding function for each item. It looks for keywords in the items ('Arm', 'Leg') so even if you change the names in the tree view the items should maintain this for it to work.
 
 ``` python
 def create_guides(self, *args):
@@ -261,7 +261,7 @@ Defines the rigging systems, joint prefix and side. Uses the Part to determine t
             or_j     = 'xyz' 
             sec_axis = 'zup'
 ```
-Defines the guide and joints groups, takes the guide for the pole vector before deleting it from the list. Groups the joints it their own group.
+Defines the guide and joints groups, takes the guide for the pole vector before deleting it from the list. Groups the joints in their own group.
 
 ``` python         
         grp_guide  = 'grp_Guides_' + str(part) + str(self.side)
@@ -347,7 +347,7 @@ Creates the hierarchy.
 
 ```
 
-It also creates a stretch system using nodes and adding the Stretch attribute by connecting this attributte to the translation X in the offset of the following control in the hierarchy.
+It also creates a stretch system using nodes and adding the Stretch attribute by connecting this attribute to the translation X in the offset of the following control in the hierarchy.
 
 ``` python
         # STRETCH FK
@@ -529,7 +529,7 @@ Connects the switch control to the first blend color nodes.
         cmds.connectAttr(ctl_switch_name + '.FK_IK', self.blc_translation_list[0] + '.blender', f=True)
 ```
 
-And the connects each blend color to the next one.
+And then connects each blend color to the next one.
 
 ``` python
         for nr in range(len(self.blc_rotation_list[:-1])):
@@ -541,7 +541,7 @@ And the connects each blend color to the next one.
             cmds.connectAttr(self.blc_translation_list[nr] + '.blender', self.blc_translation_list[nr+1] + '.blender', f=True)
 ```
 
-Finally connects the switch control to the visibility of the groups that contain each of the system controls, so it just shoes one system at a time.
+Finally connects the switch control to the visibility of the groups that contain each of the system controls, so it just shows one system at a time.
 
 ``` python
         # Manage systems visibility
