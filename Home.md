@@ -6,10 +6,11 @@ It will consist of the following Parts that can be added individually:
 
 * Spine
 * Neck
-* Limbs: Arms and Legs
+* Arm 
+* Leg
 * Hand
-* Feet
+* Foot
 
-_In the case that your rig requires extra of the same Part, they can be added by changing the name of the existing Part._
+_It is possible to add as many of the same Part as needed if the rig requires it._
 
-> **_At the moment only the limb Parts are available with a simple IK / FK system with a switch control._**
+> **_At the moment the Hand an Foot Parts are still in development and are not available**
