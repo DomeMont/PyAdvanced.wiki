@@ -1,10 +1,5 @@
 # Preview
-
-https://github.com/user-attachments/assets/ebefda27-0563-4f40-bdd5-9057dcbafa54
-
-https://github.com/user-attachments/assets/a87c987c-df84-45cd-be08-54d4e9353bf8
-
-https://github.com/user-attachments/assets/0a5d2f92-b141-42e6-8903-19a969bab90d
+[How to use Pick-A-Part](https://youtu.be/hBFgISKuadk)
 
 <img width="332" height="492" alt="PickAPart_ViewTreeUI" src="https://github.com/user-attachments/assets/8ca0b2c8-8e33-41d5-9baf-eb29309b4f22" />
 
