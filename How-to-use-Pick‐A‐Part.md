@@ -12,7 +12,7 @@ https://github.com/user-attachments/assets/0a5d2f92-b141-42e6-8903-19a969bab90d
 
 For now you can open the PickAPart.py module in maya and execute it. Upon launching the tool, we are presented with this window:
 
-<img width="340" height="469" alt="Screenshots Documentation-01" src="https://github.com/user-attachments/assets/9b69be69-fc4b-4c5a-9d7e-076dd48dd72b" />
+<img width="340" height="494" alt="Screenshots Documentation-21" src="https://github.com/user-attachments/assets/9225920a-7ae7-476b-bdb8-ae3793ba2b4a" />
 
 1. We start by writing the name of the group that will contain our rig.
 
