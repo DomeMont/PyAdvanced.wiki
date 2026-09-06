@@ -63,7 +63,7 @@ Creates a guide for the pole vector control and parents it to the first guide of
 * Contains the information needed for the guides of a neck.
 * Has the Mirror attribute set to Off by default.
 
-## Guide Creation
+# Guide Creation
 ### create_guides()
 _def create_guides(MAIN_NAME, GUIDES, all_parts):_
 
@@ -213,8 +213,9 @@ It executes:
 
 Since all the control are already created it just groups them and adds them to the Main control
 
-## Rig Process
-### def create_rig(GUIDES, MAIN_NAME, GRP_ALL, CTRL_GLOBAL, CTRL_MAIN, GRP_SKELETON, GRP_RIG, all_parts, CTRL_SIZE):
+# Rig Creation
+### create_rig()
+def create_rig(GUIDES, MAIN_NAME, GRP_ALL, CTRL_GLOBAL, CTRL_MAIN, GRP_SKELETON, GRP_RIG, all_parts, CTRL_SIZE):
 
 > Args:
 >     MAIN_NAME (string):    Name input by the user. Default: 'Main'
