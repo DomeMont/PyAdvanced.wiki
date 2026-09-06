@@ -14,3 +14,11 @@ It will consist of the following Parts that can be added individually:
 _It is possible to add as many of the same Part as needed if the rig requires it._
 
 > **_At the moment the Hand an Foot Parts are still in development and are not available**
+
+# Preview
+
+https://github.com/user-attachments/assets/ebefda27-0563-4f40-bdd5-9057dcbafa54
+
+https://github.com/user-attachments/assets/a87c987c-df84-45cd-be08-54d4e9353bf8
+
+https://github.com/user-attachments/assets/0a5d2f92-b141-42e6-8903-19a969bab90d
