@@ -240,7 +240,7 @@ _def delete_rig(GRP_ALL):_
 Deletes the Main group containing all the rig items and deletes al blend color nodes by preffix
 
 
-# CUSTOM CONTROLS
+# Custom Controls
 ### create_custom_controls()
 _def create_custom_controls(shape, ctl_name, s=1.25, normal=(1, 0, 0), color=5):_
 
