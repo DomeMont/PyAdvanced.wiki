@@ -1,4 +1,5 @@
 # Pick-A-Part
+> Project developed in the Python Advanced Masterclass by Alexander Richter, TD Academy
 
 Pick-A-Part is a tool that uses different Parts (modules) for the creation of a rig in Autodesk Maya.
 
@@ -13,9 +14,12 @@ It will consist of the following Parts that can be added individually:
 
 _It is possible to add as many of the same Part as needed if the rig requires it._
 
-> **_At the moment the Hand an Foot Parts are still in development and are not available**
+> **At the moment the Hand an Foot Parts are still in development and are not available**
 
 # Preview
+> 3D Character courtesy of Animum, 
+> 3D Modeling by Juan Solís, 
+> Concept Art by Tony Reyna.
 
 https://github.com/user-attachments/assets/ebefda27-0563-4f40-bdd5-9057dcbafa54
 
