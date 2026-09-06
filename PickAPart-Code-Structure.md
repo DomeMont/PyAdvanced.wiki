@@ -63,8 +63,10 @@ Creates a guide for the pole vector control and parents it to the first guide of
 * Contains the information needed for the guides of a neck.
 * Has the Mirror attribute set to Off by default.
 
+## Guide Creation
 ### create_guides()
 _def create_guides(MAIN_NAME, GUIDES, all_parts):_
+
 * Creates the guides for each part in the view tree under their own group and adds them to a main guide group.
 * If a new Part is added and the function is executed again only the new ones will be created and the old ones remain since it cheeks for the guides in the scene before creating them.
 
@@ -74,7 +76,9 @@ _def create_guides(MAIN_NAME, GUIDES, all_parts):_
 
 ### delete_guides()
 _def delete_guides(GUIDES):_
+
 Looks for the main guide group and deletes it
+
 
 # class Skeleton:
 * Contains all the variables and functions to create a joint chain and duplicate it for the systems the rig needs (FK, IK, IK Spline)
@@ -86,10 +90,12 @@ Looks for the main guide group and deletes it
 
 ### create_skeleton()
 _def create_skeleton(self):_
+
 Creates a joint chain based in the existing Part guides, renames them to use the correct prefix and groups them
 
 ### duplicate_skeleton()
 _def duplicate_skeleton(self):_
+
 Duplicates the previously created skeleton taking the defined joint in each subclass as the starting point.
 It duplicates the skeleton according to the determined number of systems (IK, FK, IK Spline) and renames them accordingly.
 
@@ -101,11 +107,13 @@ Contains base variables and functions for the different systems: FK, IK and a sw
 
 ### create_fk()
 _def create_fk(self, CTRL_SIZE_CM):_
+
 * Creates a control for each joint except the last one, positions them, makes a parent constraint.
 * It also creates a stretch system using nodes and adding the Stretch attribute by connecting this attribute to the translation X in the offset of the following control in the hierarchy.
 
 ### create_ik()
 _def create_ik(self, CTRL_SIZE_CM):_
+
 * Defines the control names and creates them
 * Positions the controls and creates the hierarchy. If the Part is a Leg, the IK control is oriented to the world.
 * Then creates the IK from the first to the second to last joint, adds the IK Handle under the hierarchy and parent constraint the controls to the joints.
@@ -113,6 +121,7 @@ _def create_ik(self, CTRL_SIZE_CM):_
 
 ### fkik_blend()
 _def fkik_blend(self, CTRL_SIZE_CM):_
+
 * Creates a FK / IK switch with its corresponding attribute: FK_IK
 * The control follows the start of the system via parent constraint
 * Creates a blend color node for rotation and translation for each joint, connecting the Ik anf FK joint to the node.
@@ -122,12 +131,14 @@ _def fkik_blend(self, CTRL_SIZE_CM):_
 
 ### create_ik_spline()
 _def create_ik_spline(self, CTRL_SIZE_CM):_
+
 * Defines the names for the controls, curve and IK Spline.
 * Position the controls based on the curve points.
 * Adds joints under each control and skins them to the curve.
 
 ### connect_skeletons()
 _def connect_skeletons(self, main_skeleton, sec_skeleton, axes=['X', 'Y', 'Z'], attrs=['translate', 'rotate']):_
+
 Creates a direct connection between two skeletons, only connects the input attributes and axes
 > Args:
 >        main_skeleton (list): The principal skeleton that will be used for skinning
@@ -161,6 +172,7 @@ _def mirror_rig(self):_
 
 ### change_ctrl_color()
 _def change_ctrl_color(self, group):_
+
 * Checks the color of the curves under the input group and changes them to a different one
 
 ## class LimbSkeleton(Rig):
@@ -203,8 +215,6 @@ Since all the control are already created it just groups them and adds them to t
 
 ## Rig Process
 ### def create_rig(GUIDES, MAIN_NAME, GRP_ALL, CTRL_GLOBAL, CTRL_MAIN, GRP_SKELETON, GRP_RIG, all_parts, CTRL_SIZE):
-Uses pre-established names. 
-Defines the size of the controls, and executes the functions for the main controls, and for each of the Parts rig.
 
 > Args:
 >     MAIN_NAME (string):    Name input by the user. Default: 'Main'
@@ -214,5 +224,46 @@ Defines the size of the controls, and executes the functions for the main contro
 >     GRP_SKELETON (string): Name of the skeleton group
 >     all_parts (list):      List containing all parts from the view tree
 >     CTRL_SIZE (int):       Defines the size of all controls. Default 35(cm)
+
+* Uses pre-established names to organize the rig items.
+* Defines the size of the controls.
+* Executes:
+    * _create_main_part(MAIN_NAME, GRP_ALL, CTRL_GLOBAL, CTRL_MAIN, CTRL_SIZE_CM)_
+      Creates the two Main controls, the main group and organizes them.
+    * _create_parts(MAIN_NAME, GRP_ALL, CTRL_MAIN, GRP_SKELETON, GRP_RIG, all_parts, CTRL_SIZE_CM)_
+      Creates each Part existing as guides in the view tree, their required groups and integrates them in the hierarchy.
+
+### delete_rig()
+_def delete_rig(GRP_ALL):_
+
+Deletes the Main group containing all the rig items and deletes al blend color nodes by preffix
+
+
+# CUSTOM CONTROLS
+### create_custom_controls()
+_def create_custom_controls(shape, ctl_name, s=1.25, normal=(1, 0, 0), color=5):_
+
+Creates the controls required for the different systems, easy way to reuse shapes, define its name, size, direction and color.
+
+> Args:
+>     shape (str): Shape to create
+>     ctl_name (str): Name of the control
+>     s (float, optional): Size of the control. Defaults to 1.25.
+
+* At the moment the available shapes are:
+    * cube
+    * cone
+    * lever
+    * double_circle
+    * flat_lever
+    * sphere
+    * circle
+* After its creation it changes its color and makes sure that the pivot is at the world center
+* It also groups the control under a chain of groups that will be useful for future rigging systems:
+    * offset
+    * group
+    * auto
+    * control 
+
 
 
